@@ -1,0 +1,63 @@
+# Project-specific
+docs/
+examples/videos/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Model weights / large artifacts
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+checkpoints/
+Wan2.1-T2V-*/
+
+# Logs & outputs
+*.log
+output/
+outputs/
+runs/
+wandb/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
