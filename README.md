@@ -4,13 +4,14 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv%20paper-2601.17756-b31b1b.svg)](https://arxiv.org/abs/2601.17756)&nbsp;
 [![project page](https://img.shields.io/badge/Project_page-More_visualizations-green)](https://szy-young.github.io/mv-s2v)&nbsp;
+<a href="https://huggingface.co/youngsong305/MV-S2V"><img src="https://img.shields.io/static/v1?label=%F0%9F%A4%97%20Hugging%20Face&message=Model&color=orange"></a>&nbsp;
 [![SIGGRAPH 2026](https://img.shields.io/badge/SIGGRAPH-2026-blue)](https://s2026.siggraph.org)
 
 </div>
 
 
 > [**MV-S2V: Multi-View Subject-Consistent Video Generation**](https://arxiv.org/abs/2601.17756)<br>
-> [Ziyang Song](https://szy-young.github.io/)<sup>1</sup>, [Xinyu Gong](https://gxy-1997.github.io/)<sup>2</sup>, Bangya Liu<sup>3</sup>, Zelin Zhao<sup>4</sup>
+> [Ziyang Song](https://szy-young.github.io/)<sup>1</sup>, [Xinyu Gong](https://gongxinyuu.github.io/)<sup>2</sup>, [Bangya Liu](https://neutrinoliu.github.io/)<sup>3</sup>, [Zelin Zhao](https://scholar.google.com/citations?user=UDi4V3AAAAAJ)<sup>4</sup>
 > <br><sup>1</sup>The Hong Kong Polytechnic University &nbsp;&nbsp; <sup>2</sup>The University of Texas at Austin &nbsp;&nbsp; <sup>3</sup>University of Wisconsin–Madison &nbsp;&nbsp; <sup>4</sup>Georgia Institute of Technology<br>
 > <br>SIGGRAPH 2026<br>
 
@@ -55,7 +56,7 @@ pip install "xfuser>=0.4.1"
 
 | Model | Resolution | Download |
 |---|---|---|
-| MV-S2V-14B | 480p / 720p | 🤗 *coming soon* |
+| MV-S2V-14B | 480p / 720p | 🤗 [HuggingFace](https://huggingface.co/youngsong305/MV-S2V) |
 
 MV-S2V re-uses the **VAE** and **T5 text encoder** from [Wan2.1-T2V-14B](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B). Download the base checkpoint first:
 
